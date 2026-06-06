@@ -1,0 +1,34 @@
+msrv = "1.85.0"
+avoid-breaking-exported-api = false
+too-many-arguments-threshold = 6
+type-complexity-threshold = 120
+cognitive-complexity-threshold = 15
+enum-variant-size-threshold = 64
+trivial-copy-size-limit = 64
+pass-by-value-size-limit = 128
+array-size-threshold = 128
+max-fn-params-bools = 1
+max-struct-bools = 3
+doc-valid-idents = [
+    "LR2021",
+    "LoRa",
+    "LoRaWAN",
+    "SPI",
+    "GPIO",
+    "DIO",
+    "FIFO",
+    "RSSI",
+    "SNR",
+    "TCXO",
+    "DCDC",
+    "SIMO",
+    "PA",
+    "RF",
+    "IRQ",
+    "RX",
+    "TX",
+    "US915",
+    "NiceRF",
+    "MeshCore",
+    "..",
+]
